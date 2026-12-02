@@ -33,7 +33,6 @@ Para que el sistema funcione, es necesario realizar una configuración manual ta
 
 *   **Protección de Archivos:** Configura tu servidor (vía `.htaccess` si usas Apache) para **denegar el acceso público directo** al archivo `.db` y a la carpeta `/backs`.
 *   **HTTPS:** Se recomienda encarecidamente utilizar una conexión HTTPS para asegurar que la contraseña y los datos transmitidos entre tu escritorio y el servidor no sean interceptados.
-*   **Secreto del Token:** Asegúrate de cambiar el valor por defecto de `$jwtSecret`. No compartas esta clave con terceros.
 
 
 
