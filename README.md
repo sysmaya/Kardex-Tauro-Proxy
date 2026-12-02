@@ -23,7 +23,6 @@ Para que el sistema funcione, es necesario realizar una configuración manual ta
 2.  **Configuración del Script (`proxy.php`):**
     Abre el archivo y ajusta las siguientes variables:
     *   `$remotePass`: Define la contraseña que también configurarás dentro de Kardex Tauro.
-    *   `$jwtSecret`: Establece una frase secreta única y compleja para la generación de tokens (cámbiala por seguridad).
 
 3.  **Configuración en Kardex Tauro:**
     En el menú de configuración de tu software Kardex Tauro:
